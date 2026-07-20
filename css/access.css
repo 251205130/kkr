@@ -1,0 +1,144 @@
+@charset "UTF-8";
+
+.page-header {
+    background-color: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 40px;
+    border-bottom: 3px solid #d93025;
+}
+
+.page-title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 0.2em;
+    color: #fff;
+}
+
+.access-section {
+    padding: 0 20px 60px;
+}
+
+.container-inner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #111;
+    margin-bottom: 35px;
+    letter-spacing: 0.15em;
+    position: relative;
+    padding-bottom: 12px;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background-color: #d93025;
+}
+
+.access-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #e0ddd7;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.access-table th,
+.access-table td {
+    padding: 18px 20px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    border-bottom: 1px solid #e0ddd7;
+}
+
+.access-table tr:last-child th,
+.access-table tr:last-child td {
+    border-bottom: none;
+}
+
+.access-table th {
+    background-color: #f7f5f0;
+    color: #111;
+    font-weight: bold;
+    text-align: left;
+    white-space: nowrap;
+    width: 25%;
+    min-width: 100px;
+    border-right: 1px solid #e0ddd7;
+}
+
+.access-table td {
+    color: #333;
+}
+
+@media (max-width: 599px) {
+    .access-table,
+    .access-table tbody,
+    .access-table tr,
+    .access-table th,
+    .access-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .access-table tr {
+        border-bottom: 1px solid #e0ddd7;
+    }
+
+    .access-table tr:last-child {
+        border-bottom: none;
+    }
+
+    .access-table th {
+        width: 100%;
+        border-right: none;
+        border-bottom: none;
+        padding-bottom: 6px;
+        background-color: #f7f5f0;
+        color: #d93025;
+    }
+
+    .access-table td {
+        padding-top: 4px;
+        padding-left: 20px;
+    }
+}
+
+@media (min-width: 768px) {
+    .page-header {
+        padding: 60px 20px;
+        margin-bottom: 60px;
+    }
+
+    .page-title {
+        font-size: 1.8rem;
+    }
+
+    .access-section {
+        padding-bottom: 80px;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+        margin-bottom: 45px;
+    }
+
+    .access-table th,
+    .access-table td {
+        padding: 22px 28px;
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,136 @@
+@charset "UTF-8";
+
+.menu-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.menu-section h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #111;
+    margin-bottom: 40px;
+    letter-spacing: 0.15em;
+    position: relative;
+    padding-bottom: 12px;
+}
+
+.menu-section h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background-color: #d93025;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 6px;
+    border: 1px solid #e0ddd7;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.menu-img-box {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: #f2efe9;
+}
+
+.menu-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.menu-item:hover .menu-img-box img {
+    transform: scale(1.05);
+}
+
+.menu-info {
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.menu-info h4 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+    color: #111;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    border-bottom: 1px dashed #e0ddd7;
+    padding-bottom: 8px;
+}
+
+.menu-info p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.menu-info .price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #d93025;
+    margin-bottom: 0;
+    text-align: right;
+    letter-spacing: 0.05em;
+}
+
+@media (min-width: 768px) {
+    .menu-section {
+        padding: 60px 20px 80px;
+    }
+
+    .menu-section h2 {
+        font-size: 2.2rem;
+        margin-bottom: 50px;
+    }
+
+    .menu-item {
+        flex-direction: row;
+    }
+
+    .menu-img-box {
+        width: 36%;
+        min-width: 260px;
+        aspect-ratio: auto;
+    }
+
+    .menu-info {
+        width: 64%;
+        padding: 28px 30px;
+    }
+
+    .menu-info h4 {
+        font-size: 1.35rem;
+    }
+
+    .menu-info p {
+        font-size: 1rem;
+    }
+
+    .menu-info .price {
+        font-size: 1.3rem;
+    }
+}
